@@ -175,7 +175,7 @@ Every module in the project takes a `random_state` / uses a fixed seed so that t
 
 ## 9. Vectorize, but keep it readable
 
-The Oct 4 notes wrote the gradient as `np.sum((y_pred - y) * X)`; the final code uses `np.dot(errors, X_array)`. Same thing, one call. The usual progression:
+A first version of the gradient can be written as `np.sum((y_pred - y) * X)`; the final code uses `np.dot(errors, X_array)`. Same thing, one call. The usual progression:
 
 1. Write the loop version so you are sure what is being computed.
 2. Replace sums of products with `np.dot` / `@`, elementwise ops stay as they are.

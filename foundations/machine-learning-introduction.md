@@ -35,7 +35,7 @@ In traditional programming I write the rule (`return 2 * x`). In machine learnin
 
 ## 3. The learning loop
 
-The whole field runs on one loop. This was the key idea from my first day of notes, and it still holds for every model in the project:
+The whole field runs on one loop, and every model in the project uses it:
 
 ```text
             ┌──────────────────────────────────────────────┐

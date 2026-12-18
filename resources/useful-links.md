@@ -33,8 +33,7 @@
 
 | Page | Use |
 |---|---|
-| [LeetCode problem set](https://leetcode.com/problemset/) | the Python problem-solving practice from the Sep 28 / Oct 4 journal entries — start at "easy" |
-| [Kaggle Learn](https://www.kaggle.com/learn) | short hands-on tutorials (Python, pandas, intro to ML) that match the next steps in [Challenges and lessons](../practical-learning/challenges-and-lessons.md) §4 |
+| [Kaggle Learn](https://www.kaggle.com/learn) | short hands-on tutorials (Python, pandas, intro to ML) that match the next steps in [Challenges and lessons](../practical-learning/challenges-and-lessons.md) §3 |
 
 ## My repositories
 

@@ -86,7 +86,7 @@ def gradient_descent(X, y, w=0.0, b=0.0, learning_rate=0.01, iterations=1_000):
 Three things to notice:
 
 1. The two lines `dw = ...` and `db = ...` **are** the formulas from section 3, line for line.
-2. `np.dot(errors, X_array)` replaces a Python loop: it multiplies each error by its $x$ and sums. The original notes from Oct 4 wrote it as `np.sum((y_pred - y) * X)`; the dot product is the same thing vectorized.
+2. `np.dot(errors, X_array)` replaces a Python loop: it multiplies each error by its $x$ and sums — the same thing as `np.sum(errors * X_array)`, in one call.
 3. `costs[0]` is the cost **after the first update**, not the initial cost. To know the starting point you call `compute_cost(X, y, 0, 0)` yourself — the test does exactly that.
 
 The full algorithm is explained in [Gradient descent](gradient-descent.md).
@@ -114,7 +114,7 @@ Initial cost with $w = 0, b = 0$: $J = \frac{1}{10}\sum y_i^2 = \frac{4 + 16 + 3
 | 2 000 | 1.9952 | 0.0175 | 0.0000277 |
 | 5 000 | 2.0000 | 0.0001 | ≈ 0 |
 
-My Oct 4 notes recorded the 1 000-iteration row: $w \approx 1.974$, $b \approx 0.095$. The values are close to 2 and 0, and the cost dropped from 22 to under 0.001: the model learned the relationship.
+After 1 000 iterations $w = 1.9738$ and $b = 0.0948$: close to 2 and 0, and the cost dropped from 22 to under 0.001. The model learned the relationship.
 
 Reading the table:
 

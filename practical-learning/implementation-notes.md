@@ -206,14 +206,12 @@ The repository was built in small, committed steps rather than in one drop:
 | Oct 6 | `7fba384` | Complete linear regression with tests |
 | Dec 18 | `42808ba`, `9ab5d01`, `41bb56e` | Build the rest (logistic, K-Means, network, autograd, CI); fix README; finalize |
 
-The Oct 4 notes already show the loop version of the gradient:
+The first gradient-descent commit (`3f20ec1`, Oct 2) already had the loop-friendly version of the gradient:
 
 ```python
-dw = (1 / m) * np.sum((y_pred - y) * X)      # Oct 4 notes
+dw = (1 / m) * np.sum((y_pred - y) * X)      # first commit
 dw = float(np.dot(errors, X_array) / m)     # final code — same quantity, vectorized
 ```
-
-and the synthetic result in those notes ($w \approx 1.974$, $b \approx 0.095$ after 1 000 iterations at lr 0.01) is what `main()` prints today (`1.9738`, `0.0948`, rounded).
 
 ## 12. README honesty
 

@@ -12,7 +12,7 @@
 
 | Page | Use |
 |---|---|
-| [The Python tutorial](https://docs.python.org/3/tutorial/) | the basics I listed on Sep 28: loops, functions, lists |
+| [The Python tutorial](https://docs.python.org/3/tutorial/) | the basics: loops, functions, `return`, lists |
 | [`csv` module](https://docs.python.org/3/library/csv.html) | what `load_binary_csv` is built on (`csv.DictReader`) |
 | [Packaging Python projects](https://packaging.python.org/en/latest/tutorials/packaging-projects/) | `pyproject.toml`, src layout, `pip install -e .` |
 
@@ -74,7 +74,7 @@
 | Book | Link | Status | Why it is on the list |
 |---|---|---|---|
 | **Mathematics for Machine Learning** — Deisenroth, Faisal, Ong (Cambridge, 2020) | <https://mml-book.github.io/> (free PDF) | reference | the linear algebra, calculus and probability behind the formulas; the chapter on calculus is the one to read before [Backpropagation](../deep-learning/backpropagation.md) |
-| **Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow** — Aurélien Géron | <https://github.com/ageron/handson-ml3> (notebooks) | on the list | the practical counterpart to these notes: the same algorithms with real data and a real pipeline (the gap listed in [Challenges and lessons](../practical-learning/challenges-and-lessons.md) §4) |
+| **Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow** — Aurélien Géron | <https://github.com/ageron/handson-ml3> (notebooks) | on the list | the practical counterpart to these notes: the same algorithms with real data and a real pipeline (the gap listed in [Challenges and lessons](../practical-learning/challenges-and-lessons.md) §3) |
 | **Deep Learning** — Goodfellow, Bengio, Courville (MIT Press, 2016) | <https://www.deeplearningbook.org/> | on the list | the reference for parts 2–3 once the network in `neural_network.py` feels small |
 | **Pattern Recognition and Machine Learning** — Bishop (Springer, 2006) | — | reference, not started | the Bayesian view of the same material; heavy, but precise |
 

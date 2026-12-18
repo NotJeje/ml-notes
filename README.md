@@ -4,8 +4,6 @@ My structured notes for learning machine learning: the theory, the math, and the
 
 The notes are paired with my companion repository **[ml-from-scratch](https://github.com/NotJeje/ml-from-scratch)**, where I implement every algorithm in Python and NumPy instead of calling a ready-made estimator. Each concept page links to the exact code that implements it, so the math and the implementation never drift apart.
 
-> The two old dated journal files (Sep 28 and Oct 4, 2026) were folded into this structure. Nothing was deleted: the machine-learning parts moved into their topic pages, and the journal entries themselves live in [Challenges and lessons](practical-learning/challenges-and-lessons.md).
-
 ## Table of contents
 
 ### Foundations — the vocabulary and the big picture
@@ -52,7 +50,7 @@ The notes are paired with my companion repository **[ml-from-scratch](https://gi
 |---|---|
 | [Experiments](practical-learning/experiments.md) | Lab notebook: every number in these notes, with the setup that produced it |
 | [Implementation notes](practical-learning/implementation-notes.md) | Why the code is structured the way it is: layout, validation, tooling, tests |
-| [Challenges and lessons](practical-learning/challenges-and-lessons.md) | The old journal entries, my problem-solving process, and what building this taught me |
+| [Challenges and lessons](practical-learning/challenges-and-lessons.md) | My problem-solving process, what building the project taught me, and what is still open |
 
 ### Resources
 
@@ -96,10 +94,8 @@ Every note ends with a short **self-check** so I can test myself later instead o
 
 | Date | What happened |
 |---|---|
-| Sep 28, 2026 | First notes: Andrew Ng's Machine Learning Specialization, supervised learning basics |
 | Sep 29–30, 2026 | `ml-from-scratch` repo created; linear-regression cost function started |
 | Oct 2, 2026 | Gradient descent and convergence plot added |
-| Oct 4, 2026 | Regression math notes: model, cost, gradient descent, connection to code |
 | Oct 6, 2026 | Linear regression completed with tests |
 | Dec 18, 2026 | Repository finalized: logistic regression, K-Means, two-layer neural network, autograd engine, CI. Notes restructured into this layout |
 

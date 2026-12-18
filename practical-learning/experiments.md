@@ -30,7 +30,7 @@ Notation: lr = learning rate, "cost" = the training cost returned by the trainer
 | 5 000 | 2.0000 | 0.0001 | ≈ 0 |
 | 10 000 | 2.0000 | 0.0000 | ≈ 0 |
 
-**What it means:** fast at first, then a long geometric tail. $w$ is within 2 % after 100 iterations; $b$ takes 5 000 to reach 0.0001. The 1 000-iteration row is the result recorded in the Oct 4 notes. See [Linear regression](../machine-learning/linear-regression.md) §6.
+**What it means:** fast at first, then a long geometric tail. $w$ is within 2 % after 100 iterations; $b$ takes 5 000 to reach 0.0001. See [Linear regression](../machine-learning/linear-regression.md) §6.
 
 ## 2. Learning-rate sweep (linear regression)
 
