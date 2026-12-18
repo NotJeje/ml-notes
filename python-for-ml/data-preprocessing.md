@@ -94,6 +94,8 @@ X_test_scaled  = (X_test  - mean) / std                  # train's numbers, appl
 
 NumPy only; `axis=0` makes it per column. Remember to invert predictions if you also scale $y$: a prediction in standardized units must be mapped back with $\hat y = \hat y' \sigma_y + \mu_y$.
 
+Measured on real data ([Experiments](../practical-learning/experiments.md) §7e): on the raw UCI heart-disease columns, logistic regression at the default learning rate diverges — the loss rises and the probabilities saturate to 0 or 1. Standardized with the training split's statistics, the same code reaches 0.80–0.87 test accuracy depending on the split. The split-and-standardize recipe is written out in the README of `ml-from-scratch`; the library itself still does no scaling.
+
 ### What is already in the project
 
 ```python

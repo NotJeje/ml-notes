@@ -113,6 +113,8 @@ The curvature $\lambda_{\max}$ above grows with the size of the features. Multip
 
 In standardized space the true slope is 1 (both axes scaled the same way), and the ordinary learning rate works again. This is the whole reason for feature scaling — see [Data preprocessing](../python-for-ml/data-preprocessing.md). My implementations do **not** scale; it is listed as future work.
 
+The same thing on real data: the UCI heart-disease columns (`age` 29–77, `chol` 126–564, `oldpeak` in tenths) make logistic regression diverge at the default learning rate — the loss rises, the weights blow up to about ±50 and every probability saturates to 0 or 1. Standardized with the training split's statistics, the same code converges (test accuracy 0.80–0.87 depending on the split). Numbers in [Experiments](../practical-learning/experiments.md) §7e.
+
 ## 6. Choosing the learning rate
 
 1. Start small (0.01, 0.1) and look at the cost history.

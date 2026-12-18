@@ -177,7 +177,7 @@ X, y = load_binary_csv("data/heart.csv", target_column="target")
 
 `load_binary_csv` reads a numeric CSV with Python's `csv` module, treats `target > 0` as disease and `0` as no disease (the convention of the UCI Cleveland heart-disease dataset), and returns validated arrays. It raises if a column is non-numeric or missing.
 
-Honest note: no dataset file is bundled, so the repository claims **no accuracy number** for heart disease. To get one you have to add the CSV, split it, scale it — and only then fit. That pipeline is described in [Data preprocessing](../python-for-ml/data-preprocessing.md); it is not automated in the project.
+Honest note: no dataset file is bundled, so the repository claims **no accuracy number** for heart disease. Run as an experiment on the real UCI file (297 rows, split 80/20, features standardized with the training split's statistics), the pipeline reaches 0.80–0.87 test accuracy depending on the split seed — and on the *raw* columns it does not converge at all. The numbers are in [Experiments](../practical-learning/experiments.md) §7e; the recipe is in the project README and in [Data preprocessing](../python-for-ml/data-preprocessing.md); it is not automated in the library.
 
 ## 10. Limitations of my implementation
 

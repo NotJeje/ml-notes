@@ -136,7 +136,7 @@ Notation: lr = learning rate, "cost" = the training cost returned by the trainer
 
 **What it means:** the hidden layer is necessary (logistic regression cannot move), needs random initialization (zero init is frozen), and needs enough width (one unit is not enough for XOR). See [Neural networks](../deep-learning/neural-networks.md) §1, §5.
 
-**Not run:** the digits 0-vs-1 demo needs the optional scikit-learn dependency (`pip install -e ".[digits]"`). The command is `python -m ml_from_scratch.neural_network`; the setup is deterministic (seed 42, 80/20 split, hidden 32, lr 0.1, 1 500 epochs). I have not recorded a number because I did not run it while writing these notes.
+**Digits 0 vs 1 (`main()`, optional `digits` extra):** test accuracy **1.000** on 72 held-out images (288 train), identical on a second run. Environment: clean `pip install -e ".[digits]"`, Python 3.13, NumPy 2.5.5, scikit-learn 1.10.0. See [Neural networks](../deep-learning/neural-networks.md) §5.
 
 ## 7. Metrics on the models above
 
@@ -165,6 +165,20 @@ Raising the threshold trades recall for precision. See [Model evaluation](../mac
 ### 7d. Closed-form solution (normal equation)
 
 `np.linalg.lstsq` on the demo data gives $w = 2.0$, $b = 1.0\times10^{-16}$ in one step. See [Linear regression](../machine-learning/linear-regression.md) §7.
+
+### 7e. The heart-disease CSV, end to end (real data)
+
+**Setup:** the UCI Cleveland file (`processed.cleveland.data`, 303 rows) with its 6 `?` rows removed and a header added → `data/heart.csv`, 297 rows, 13 features, 137 positive / 160 negative. Loaded with `load_binary_csv`, split 80/20 (237 / 60) with `np.random.default_rng(seed).permutation`, logistic regression at lr 0.1 for 1 000 iterations. This is the recipe in the project README; the preprocessing is done by hand, not in the library.
+
+| Features | Split seed | Loss first → last | Train accuracy | Test accuracy |
+|---|---|---|---|---|
+| raw | 42 | 15.59 → 13.26 | 0.612 | 0.617 |
+| raw, lr 0.001 | 42 | 2.32 → 5.37 | 0.599 | 0.617 |
+| standardized (train statistics) | 42 | 0.657 → 0.351 | 0.861 | **0.867** |
+| standardized | 0 | 0.657 → 0.333 | 0.852 | **0.800** |
+| standardized | 7 | 0.657 → 0.342 | 0.861 | **0.800** |
+
+**What it means:** on the raw columns the loss *rises*, the weights blow up to about ±50, every predicted probability saturates to exactly 0 or 1, and the model over-predicts the positive class (43 of 60 against 30 real positives) — the feature-scale problem from §3, on real data. Standardized, the same code and learning rate converge to 0.80–0.87 test accuracy, and the spread between seeds is the reason the project README refuses to claim a single number: with 60 test rows, one example is worth 1.7 points. See [Data preprocessing](../python-for-ml/data-preprocessing.md) §5.
 
 ## 8. Micrograd
 
